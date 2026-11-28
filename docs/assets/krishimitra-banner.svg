@@ -1,35 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
-<title id="title">KrishiMitra AI — Crop intelligence for every farmer</title>
-<desc id="desc">A deep forest green banner with a stylized glowing leaf, crop rows, and the KrishiMitra AI project title.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img" aria-labelledby="title desc">
+<title id="title">KrishiMitra AI — 3D crop intelligence</title>
+<desc id="desc">A bright, dimensional agriculture technology scene with a floating crop scan interface, glossy leaves, a glowing AI core, crop fields and vivid green, teal and orange accents.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102f24"/><stop offset=".55" stop-color="#174c35"/><stop offset="1" stop-color="#071f19"/></linearGradient>
-  <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d7ff9a"/><stop offset=".55" stop-color="#72d65b"/><stop offset="1" stop-color="#21a66b"/></linearGradient>
-  <radialGradient id="glow"><stop offset="0" stop-color="#a7ed78" stop-opacity=".24"/><stop offset="1" stop-color="#a7ed78" stop-opacity="0"/></radialGradient>
-  <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#d9f4d5" opacity=".13"/></pattern>
-  <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="15"/></filter>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fff0"/><stop offset=".52" stop-color="#e4fff3"/><stop offset="1" stop-color="#d9f4ff"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c9ff73"/><stop offset=".42" stop-color="#58d84b"/><stop offset="1" stop-color="#078b58"/></linearGradient>
+ <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c9b69"/><stop offset="1" stop-color="#07533f"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9dfaff"/><stop offset=".48" stop-color="#22c9e8"/><stop offset="1" stop-color="#087da9"/></linearGradient>
+ <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe29a"/><stop offset=".48" stop-color="#ff9b36"/><stop offset="1" stop-color="#ed5a18"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff" stop-opacity=".96"/><stop offset="1" stop-color="#eafff4" stop-opacity=".82"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".25" stop-color="#a9c5c0"/><stop offset=".5" stop-color="#faffff"/><stop offset=".78" stop-color="#8da9a3"/><stop offset="1" stop-color="#f8ffff"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#8ce85a" stop-opacity=".55"/><stop offset="1" stop-color="#8ce85a" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#167b5c" stroke-opacity=".07"/></pattern>
+ <filter id="shadow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+ <filter id="lift" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1600" height="520" rx="34" fill="url(#bg)"/>
-<rect width="1600" height="520" rx="34" fill="url(#dots)"/>
-<circle cx="1290" cy="250" r="310" fill="url(#glow)"/>
-<path d="M0 425 C260 360 420 500 700 430 S1160 360 1600 430 V520 H0Z" fill="#071b16" opacity=".55"/>
-<path d="M850 520 Q1080 390 1270 520 M990 520 Q1180 350 1430 520 M1160 520 Q1330 400 1580 520" fill="none" stroke="#8edb73" stroke-width="3" opacity=".22"/>
-<g transform="translate(1120 78)">
-  <circle cx="180" cy="170" r="170" fill="#a7ed78" opacity=".08"/>
-  <path d="M184 324 C172 249 162 171 179 86" fill="none" stroke="#c8f49a" stroke-width="12" stroke-linecap="round"/>
-  <path d="M179 190 C75 190 25 128 43 43 C129 36 193 82 179 190Z" fill="url(#leaf)" stroke="#d9ffb2" stroke-width="4"/>
-  <path d="M179 190 C208 91 278 57 349 83 C348 170 283 224 179 190Z" fill="#58c96b" stroke="#c5f49a" stroke-width="4"/>
-  <path d="M179 190 Q120 122 57 56 M179 190 Q253 128 335 96" fill="none" stroke="#efffd2" stroke-width="4" opacity=".8"/>
-  <path d="M182 323 C145 269 97 265 58 283 C78 336 128 356 182 323Z" fill="#46b96c" stroke="#b9ed91" stroke-width="3"/>
-  <path d="M183 323 C215 270 263 264 306 283 C283 338 235 355 183 323Z" fill="#83d96a" stroke="#c9f5a0" stroke-width="3"/>
-  <path d="M184 323 L184 390" stroke="#d8f6aa" stroke-width="9" stroke-linecap="round"/>
-  <circle cx="40" cy="43" r="8" fill="#f5d879"/><circle cx="350" cy="83" r="7" fill="#f5d879"/>
+<!-- bright premium canvas -->
+<rect width="1600" height="600" rx="34" fill="url(#sky)"/>
+<rect width="1600" height="600" rx="34" fill="url(#grid)"/>
+<circle cx="1240" cy="260" r="360" fill="url(#halo)"/>
+<circle cx="150" cy="570" r="250" fill="#ffcf75" opacity=".13"/>
+<!-- rolling field landscape -->
+<path d="M0 445C210 390 360 460 550 425S900 380 1100 430S1390 385 1600 425V600H0Z" fill="#b8ed8c" opacity=".48"/>
+<path d="M0 500C220 425 400 510 610 470S980 430 1180 475S1450 440 1600 470V600H0Z" fill="#4acb79" opacity=".28"/>
+<path d="M0 545Q300 445 600 540T1200 520T1600 510V600H0Z" fill="#148c63" opacity=".13"/>
+<g fill="none" stroke="#168a62" stroke-width="3" opacity=".22">
+ <path d="M920 600Q1060 485 1230 600M1050 600Q1190 455 1390 600M1190 600Q1340 485 1530 600"/>
 </g>
-<g font-family="Arial, Helvetica, sans-serif" fill="#f7fff3">
-  <text x="110" y="112" font-size="24" font-weight="700" letter-spacing="5" fill="#b9ed91">AI FOR AGRICULTURE  /  AVISHKAAR SEASON 4</text>
-  <text x="105" y="235" font-size="88" font-weight="800" letter-spacing="-3">KrishiMitra AI</text>
-  <text x="112" y="296" font-size="34" font-weight="500" fill="#d6f0d0">Crop disease insights. Clearer guidance. Local languages.</text>
-  <rect x="112" y="350" width="420" height="3" rx="2" fill="#9ce56d"/>
-  <text x="112" y="400" font-size="22" fill="#e3f4df">A farmer-focused multilingual crop-health prototype</text>
-  <text x="112" y="455" font-size="18" fill="#a8cdb4">REACT  •  FASTAPI  •  LITERT  •  ENGLISH / TELUGU / HINDI</text>
+<!-- small crop rows -->
+<g opacity=".58" stroke="#168b5b" stroke-width="4" fill="none">
+ <path d="M1050 560q-18 -38 -35 -48m35 48q12 -38 32 -49m-32 49v-57"/>
+ <path d="M1450 555q-16 -36 -34 -46m34 46q14 -36 33 -48m-33 48v-56"/>
+ <path d="M1530 555q-12 -28 -27 -37m27 37q12 -28 26 -37m-26 37v-45"/>
+</g>
+<!-- text panel -->
+<g font-family="Arial,Helvetica,sans-serif">
+ <rect x="86" y="70" width="575" height="42" rx="21" fill="#e1f8d8" stroke="#a8e58c"/>
+ <circle cx="110" cy="91" r="6" fill="#28b96a"/>
+ <text x="130" y="99" font-size="20" font-weight="800" letter-spacing="3" fill="#16875b">AI FOR AGRICULTURE  /  AVISHKAAR SEASON 4</text>
+ <text x="82" y="230" font-size="92" font-weight="900" letter-spacing="-4" fill="#103d31">KrishiMitra</text>
+ <text x="84" y="326" font-size="92" font-weight="900" letter-spacing="-4" fill="url(#deep)">AI</text>
+ <text x="90" y="386" font-size="31" font-weight="700" fill="#315e50">Crop disease insights.</text>
+ <text x="90" y="430" font-size="31" font-weight="700" fill="#315e50">Clearer guidance. Local languages.</text>
+ <rect x="90" y="466" width="440" height="6" rx="3" fill="url(#orange)"/>
+ <text x="90" y="518" font-size="21" font-weight="600" fill="#416e5d">A farmer-focused multilingual crop-health prototype</text>
+ <g font-size="17" font-weight="800" letter-spacing="2">
+  <text x="90" y="560" fill="#11895e">REACT</text><text x="166" y="560" fill="#9bb5a8">•</text>
+  <text x="190" y="560" fill="#087fa5">FASTAPI</text><text x="286" y="560" fill="#9bb5a8">•</text>
+  <text x="310" y="560" fill="#ef8126">LITERT</text><text x="390" y="560" fill="#9bb5a8">•</text>
+  <text x="414" y="560" fill="#11895e">EN / TE / HI</text>
+ </g>
+</g>
+<!-- orbital rings behind the 3D crop scanner -->
+<g transform="translate(1195 292)" fill="none" stroke-width="3" opacity=".68">
+ <ellipse rx="270" ry="105" stroke="#22b8a0" stroke-dasharray="7 12" transform="rotate(-28)">
+  <animateTransform attributeName="transform" type="rotate" values="-28;332" dur="48s" repeatCount="indefinite"/>
+ </ellipse>
+ <ellipse rx="240" ry="92" stroke="#ff9b36" stroke-opacity=".7" transform="rotate(52)">
+  <animateTransform attributeName="transform" type="rotate" values="52;412" dur="60s" repeatCount="indefinite"/>
+ </ellipse>
+</g>
+<!-- floating glass scan dashboard -->
+<g transform="translate(1010 112)" filter="url(#lift)">
+ <g>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5s" repeatCount="indefinite"/>
+  <rect x="12" y="20" width="420" height="340" rx="28" fill="#0c6049" opacity=".12" filter="url(#shadow)"/>
+  <rect x="0" y="0" width="420" height="340" rx="28" fill="url(#glass)" stroke="#ffffff" stroke-width="3"/>
+  <rect x="0" y="0" width="420" height="340" rx="28" fill="none" stroke="#72d7c0" stroke-opacity=".65" stroke-width="2"/>
+  <rect x="22" y="20" width="376" height="38" rx="12" fill="#e4f8eb"/>
+  <circle cx="42" cy="39" r="6" fill="#42c86b"/><circle cx="62" cy="39" r="6" fill="#ffb34d"/><circle cx="82" cy="39" r="6" fill="#55c7e5"/>
+  <text x="105" y="45" font-family="Arial" font-size="15" font-weight="800" fill="#246b51">KRISHIMITRA  /  LEAF SCAN</text>
+  <rect x="26" y="78" width="216" height="202" rx="18" fill="#dff5df" stroke="#a8dfaa"/>
+  <circle cx="134" cy="178" r="80" fill="#a8e58c" opacity=".35"/>
+  <g transform="translate(135 176)">
+   <path d="M-5 65C-18 5 -8 -52 16 -91" fill="none" stroke="#247e50" stroke-width="9" stroke-linecap="round"/>
+   <path d="M-6 36C-82 42 -109 -9 -87 -65C-28 -76 11 -29 -6 36Z" fill="url(#green)" stroke="#f6ffe8" stroke-width="3"/>
+   <path d="M-6 36Q-47 -11 -80 -60" fill="none" stroke="#edffce" stroke-width="3"/>
+   <path d="M3 3C-2 -58 45 -92 91 -80C99 -27 58 20 3 3Z" fill="url(#deep)" stroke="#d8ffb8" stroke-width="3"/>
+   <path d="M3 3Q47 -44 84 -73" fill="none" stroke="#d8ffb8" stroke-width="3"/>
+   <path d="M-3 62Q-42 27 -71 45Q-56 91 -3 62Z" fill="#55c96d"/>
+  </g>
+  <path d="M50 98h26m-26 0v26m166 -26h-26m26 0v26M50 260h26m-26 0v-26m166 26h-26m26 0v-26" fill="none" stroke="#0caa73" stroke-width="5" stroke-linecap="round"/>
+  <rect x="260" y="78" width="136" height="86" rx="16" fill="#eaf8ee" stroke="#bde7c5"/>
+  <text x="278" y="104" font-family="Arial" font-size="13" font-weight="800" fill="#3b8560">AI SCREENING</text>
+  <text x="278" y="132" font-family="Arial" font-size="17" font-weight="800" fill="#165d43">Leaf scan</text>
+  <circle cx="370" cy="101" r="7" fill="#35c978"/>
+  <rect x="260" y="178" width="136" height="102" rx="16" fill="#fff4e2" stroke="#ffcf8d"/>
+  <text x="278" y="205" font-family="Arial" font-size="13" font-weight="800" fill="#bd762b">VOICE MITRA</text>
+  <path d="M285 230v18m-9 -9a9 9 0 0 0 18 0v-9a9 9 0 0 0 -18 0v9m9 18v8m-10 0h20" fill="none" stroke="#ef8c2c" stroke-width="4" stroke-linecap="round"/>
+  <text x="310" y="239" font-family="Arial" font-size="14" font-weight="700" fill="#895522">EN / TE / HI</text>
+  <text x="310" y="258" font-family="Arial" font-size="11" fill="#9b7040">Voice & text</text>
+  <rect x="26" y="296" width="370" height="26" rx="13" fill="#e5f7ed"/>
+  <text x="211" y="314" text-anchor="middle" font-family="Arial" font-size="12" font-weight="800" letter-spacing="1.2" fill="#247b55">CROP HEALTH • KNOWLEDGE • ACCESS</text>
+ </g>
+</g>
+<!-- dimensional floating leaf -->
+<g transform="translate(1450 128)">
+ <g>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -13;0 0" dur="3.8s" repeatCount="indefinite"/>
+  <ellipse cx="0" cy="4" rx="65" ry="20" fill="#168b5d" opacity=".15" filter="url(#soft)"/>
+  <path d="M-5 60C-57 10 -33 -48 42 -65C64 -2 40 50 -5 60Z" fill="url(#green)" stroke="#f8ffe9" stroke-width="3"/>
+  <path d="M-5 60Q14 -3 38 -53" fill="none" stroke="#f4ffdf" stroke-width="4" stroke-linecap="round"/>
+  <path d="M10 22L-20 2M20 -4L-3 -25" fill="none" stroke="#d7ffb8" stroke-width="3"/>
+  <path d="M-5 60L-14 83" stroke="#278c56" stroke-width="7" stroke-linecap="round"/>
+ </g>
+</g>
+<!-- floating orange and teal 3D cubes -->
+<g transform="translate(940 130)">
+ <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3.2s" repeatCount="indefinite"/>
+  <path d="M0 22L34 3L68 22L34 42Z" fill="url(#orange)"/><path d="M0 22L34 42V82L0 62Z" fill="#d95b19"/><path d="M34 42L68 22V62L34 82Z" fill="#ff9b36"/>
+ </g>
+</g>
+<g transform="translate(1480 405)">
+ <g><animateTransform attributeName="transform" type="translate" values="0 0;0 10;0 0" dur="4.1s" repeatCount="indefinite"/>
+  <path d="M0 18L29 2L58 18L29 35Z" fill="url(#cyan)"/><path d="M0 18L29 35V69L0 52Z" fill="#087b9b"/><path d="M29 35L58 18V52L29 69Z" fill="#20c3df"/>
+ </g>
+</g>
+<!-- orbiting pollen nodes -->
+<g fill="#ffb544">
+ <circle cx="905" cy="265" r="6"><animate attributeName="cy" values="265;251;265" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="1515" cy="285" r="5"><animate attributeName="cy" values="285;300;285" dur="3.5s" repeatCount="indefinite"/></circle>
+ <circle cx="1385" cy="80" r="5"><animate attributeName="r" values="4;7;4" dur="2.7s" repeatCount="indefinite"/></circle>
 </g>
 </svg>
