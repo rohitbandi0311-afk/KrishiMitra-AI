@@ -100,7 +100,7 @@ flowchart TD
 |---|---|---|
 | Frontend | React, Vite, TypeScript | User interface, scan workflow and dashboard |
 | Backend | Python, FastAPI, Uvicorn | API endpoints and application logic |
-| Model runtime | LiteRT / TensorFlow Lite | On-device-style local server inference from the exported model |
+| Model runtime | LiteRT / TensorFlow Lite | Model inference in the FastAPI backend |
 | Image processing | Pillow, NumPy | Image decoding, RGB conversion and tensor preparation |
 | Advisory | Curated knowledge catalog | Retrieval of available crop and disease information |
 | Voice experience | Browser speech capabilities and question-matching API | Speech interaction where supported by the browser |
