@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="docs/assets/krishimitra-banner.svg" alt="KrishiMitra AI — Crop disease insights, clearer guidance, local languages" width="100%" />
+  <img src="https://raw.githubusercontent.com/rohitbandi0311-afk/KrishiMitra-AI/main/docs/assets/krishimitra-banner.svg" alt="KrishiMitra AI — Crop disease insights, clearer guidance, local languages" width="100%" />
   <br/>
   <img src="docs/assets/animated-feature-icons.svg" alt="Animated 3D crop scan, AI, voice and agriculture feature icons" width="88%" />
 
