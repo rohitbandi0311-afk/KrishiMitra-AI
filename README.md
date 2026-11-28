@@ -64,7 +64,7 @@
   </table>
 </div>
 
-### What faculty can review
+### What judges can review
 
 | Review area | What to look for |
 |---|---|
@@ -127,6 +127,21 @@ KrishiMitra AI brings three connected capabilities into one web application.
 
 > **Important design choice:** prediction and advisory are separate. The ML model classifies an image; the advisory layer retrieves or matches reviewed knowledge. The system does not treat a model prediction as a confirmed diagnosis.
 
+## Demo evidence
+
+The current prototype has been exercised through these demonstration flows:
+
+| Demo | Observed result | What this demonstrates |
+|---|---|---|
+| **Leaf-image screening** | The bundled sample image was processed by the real LiteRT pipeline and returned a Tomato Late Blight prediction with a 99.7% score in that run. | The exported model loads and produces a prediction through the application pipeline. This single image is a smoke test, not an accuracy measurement or confirmed diagnosis. |
+| **English Crop Doctor** | A typed question about tomato late blight returned symptoms, possible causes, preventive measures, safe next steps and an NC State Extension reference. | The advisory layer can retrieve supported, referenced information. |
+| **Telugu Voice Mitra** | A typed Telugu question about tomato late blight returned Telugu advisory content. | The multilingual question-and-response flow works for this tested example. |
+| **Hindi Voice Mitra** | A typed Hindi question about tomato late blight returned Hindi advisory content. | The multilingual question-and-response flow works for this tested example. |
+
+**Demo note:** The English, Telugu and Hindi tests above used typed questions. The interface exposes browser voice controls, but microphone recognition and spoken playback should be tested separately on the presentation device before claiming a complete voice-input demonstration.
+
+For a live presentation, use this sequence: (1) upload a supported leaf image, (2) explain the predicted class and confidence as a screening result, (3) ask the Crop Doctor a tomato late-blight question, and (4) repeat the advisory question in Telugu and Hindi.
+
 ## System architecture
 
 ```mermaid
@@ -176,7 +191,7 @@ We want the system's boundaries to be as clear as its capabilities.
 - Advisory responses are limited to the reviewed catalog. Unsupported or ambiguous questions do not receive invented disease-specific advice.
 - Advisory entries do not prescribe pesticides, chemical dosages or treatment schedules.
 - Voice recognition and speech quality depend on browser support and language availability.
-- The real-model smoke test is not an accuracy evaluation; no accuracy percentage is claimed here.
+- The real-model smoke test is not an accuracy evaluation; no accuracy percentage is claimed here. The 99.7% score shown in the demo is the confidence for one sample prediction, not model accuracy.
 
 ### Advisory coverage
 
