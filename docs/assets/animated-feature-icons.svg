@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="t d">
+<title id="t">KrishiMitra AI animated feature icons</title>
+<desc id="d">Glossy 3D leaf, image scan, AI chip, multilingual voice and growing crop icons floating gently in green, teal and orange.</desc>
+<defs>
+ <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#d8ff9a"/><stop offset=".5" stop-color="#57d84c"/><stop offset="1" stop-color="#087b4c"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#a7fbff"/><stop offset=".5" stop-color="#21c9e7"/><stop offset="1" stop-color="#08789b"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#ffe6a1"/><stop offset=".5" stop-color="#ffad45"/><stop offset="1" stop-color="#e56a1b"/></linearGradient>
+ <linearGradient id="silver" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#a4bbb3"/><stop offset=".7" stop-color="#faffff"/><stop offset="1" stop-color="#6f8f83"/></linearGradient>
+ <filter id="shadow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<g fill="none" stroke="#8ccfb0" stroke-width="2" opacity=".35"><path d="M100 90H1100" stroke-dasharray="4 13"/></g>
+<!-- leaf / advisory -->
+<g transform="translate(130 82)">
+ <ellipse cy="48" rx="49" ry="10" fill="#287d4c" opacity=".15" filter="url(#shadow)"/>
+ <g><animateTransform attributeName="transform" type="rotate" values="-5;5;-5" dur="4s" repeatCount="indefinite"/>
+  <path d="M-4 39C-51 2 -30 -48 36 -54C55 3 35 42 -4 39Z" fill="url(#leaf)" stroke="#f4ffe5" stroke-width="3"/>
+  <path d="M-4 39Q16 -5 32 -43" fill="none" stroke="#efffd7" stroke-width="3"/>
+ </g>
+</g>
+<!-- camera scan -->
+<g transform="translate(365 82)">
+ <ellipse cy="49" rx="48" ry="10" fill="#087b9b" opacity=".14" filter="url(#shadow)"/>
+ <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.3s" repeatCount="indefinite"/>
+  <rect x="-38" y="-27" width="76" height="58" rx="14" fill="url(#silver)" stroke="#fff" stroke-width="2"/>
+  <rect x="-29" y="-19" width="58" height="43" rx="9" fill="#dffaff" stroke="#24b9d5" stroke-width="3"/>
+  <circle cy="2" r="14" fill="url(#blue)" stroke="#fff" stroke-width="3"/>
+  <circle cy="2" r="6" fill="#087a9c"/>
+  <path d="M-24 -34h17m-17 0v12m48 -12H7m17 0v12M-24 38h17m-17 0V26m48 12H7m17 0V26" fill="none" stroke="#159fbb" stroke-width="4" stroke-linecap="round"/>
+ </g>
+</g>
+<!-- AI chip -->
+<g transform="translate(600 82)">
+ <ellipse cy="49" rx="48" ry="10" fill="#087b9b" opacity=".14" filter="url(#shadow)"/>
+ <g><animateTransform attributeName="transform" type="rotate" values="0;7;0;-7;0" dur="5s" repeatCount="indefinite"/>
+  <rect x="-30" y="-30" width="60" height="60" rx="12" fill="#164f42" stroke="url(#silver)" stroke-width="4"/>
+  <rect x="-20" y="-20" width="40" height="40" rx="7" fill="#e9fff4" stroke="#2abf88" stroke-width="3"/>
+  <text x="0" y="7" text-anchor="middle" font-family="Arial" font-size="20" font-weight="900" fill="#13875e">AI</text>
+  <g stroke="url(#gold)" stroke-width="5" stroke-linecap="round"><path d="M-40 -17h10M-40 0h10M-40 17h10M30 -17h10M30 0h10M30 17h10M-17 -40v10M0 -40v10M17 -40v10M-17 30v10M0 30v10M17 30v10"/></g>
+ </g>
+</g>
+<!-- voice -->
+<g transform="translate(835 82)">
+ <ellipse cy="49" rx="48" ry="10" fill="#d47a25" opacity=".14" filter="url(#shadow)"/>
+ <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.8s" repeatCount="indefinite"/>
+  <path d="M-34 -15Q-34 -31 -18 -31H20Q36 -31 36 -15V11Q36 27 20 27H0L-18 42V27Q-34 27 -34 11Z" fill="url(#blue)" stroke="#fff" stroke-width="3"/>
+  <g fill="#fff"><circle cx="-15" cy="-2" r="5"/><circle cy="-2" r="5"/><circle cx="15" cy="-2" r="5"/></g>
+  <path d="M-20 43q20 14 40 0" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+ </g>
+</g>
+<!-- crop sprout -->
+<g transform="translate(1070 82)">
+ <ellipse cy="49" rx="48" ry="10" fill="#287d4c" opacity=".14" filter="url(#shadow)"/>
+ <g><animateTransform attributeName="transform" type="rotate" values="-4;4;-4" dur="3.5s" repeatCount="indefinite"/>
+  <path d="M0 34V-10" stroke="#168957" stroke-width="8" stroke-linecap="round"/>
+  <path d="M0 -3C-43 -4 -54 -34 -42 -56C-10 -55 8 -32 0 -3Z" fill="url(#leaf)" stroke="#f4ffe5" stroke-width="3"/>
+  <path d="M0 -3C4 -40 32 -53 55 -38C54 -9 31 6 0 -3Z" fill="url(#leaf)" stroke="#f4ffe5" stroke-width="3"/>
+  <path d="M-2 34Q-27 12 -43 29Q-30 52 -2 34Z" fill="#b87942"/>
+  <path d="M2 34Q27 12 43 29Q30 52 2 34Z" fill="#a36b3d"/>
+ </g>
+</g>
+</svg>
