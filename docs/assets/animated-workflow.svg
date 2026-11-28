@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">KrishiMitra AI animated workflow</title>
+<desc id="desc">Animated workflow showing a farmer using the KrishiMitra interface, choosing leaf scanning or crop guidance, and receiving screening results or curated multilingual advice.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7fbf5"/><stop offset="1" stop-color="#e8f5eb"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#176b4b"/><stop offset="1" stop-color="#27966a"/></linearGradient>
+  <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#ea580c"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#174d38" flood-opacity=".12"/></filter>
+  <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#27966a"/></marker>
+  <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ea8b22"/></marker>
+  <style>
+    text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;fill:#183b2d}
+    .eyebrow{font-size:13px;font-weight:800;letter-spacing:2px;fill:#54816b}
+    .heading{font-size:23px;font-weight:800}
+    .sub{font-size:15px;fill:#60796c}
+    .card{fill:#fff;stroke:#d7e8dc;stroke-width:2;filter:url(#shadow)}
+    .scan{stroke:#27966a;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .guide{stroke:#e59a35;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .flow{stroke-dasharray:12 13;animation:flow 1.2s linear infinite}
+    .flowSlow{stroke-dasharray:10 14;animation:flow 1.8s linear infinite}
+    .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite}
+    .dot{filter:drop-shadow(0 0 5px currentColor)}
+    @keyframes flow{to{stroke-dashoffset:-50}}
+    @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.035);opacity:.88}}
+    @media(prefers-reduced-motion:reduce){.flow,.flowSlow,.pulse{animation:none}}
+  </style>
+</defs>
+<rect width="1200" height="900" rx="34" fill="url(#bg)"/>
+<circle cx="1080" cy="110" r="150" fill="#d5f0df" opacity=".55"/>
+<circle cx="120" cy="790" r="180" fill="#d9efe2" opacity=".55"/>
+<text x="64" y="58" class="eyebrow">KRISHIMITRA AI  /  PRODUCT WORKFLOW</text>
+<text x="64" y="100" font-size="34" font-weight="850">From a leaf photo to clearer next steps</text>
+<text x="64" y="130" class="sub">Two connected paths: AI image screening and curated crop guidance</text>
+
+<!-- Entry -->
+<g class="pulse">
+  <rect class="card" x="410" y="166" width="380" height="94" rx="22"/>
+  <circle cx="463" cy="213" r="27" fill="#e7f5eb"/>
+  <path d="M452 224c1-13 7-20 11-20s10 7 11 20M463 200a8 8 0 1 0 0-16 8 8 0 0 0 0 16" fill="none" stroke="#247b55" stroke-width="3" stroke-linecap="round"/>
+  <text x="510" y="205" class="heading">Farmer opens KrishiMitra</text>
+  <text x="510" y="231" class="sub">Web app · English · తెలుగు · हिन्दी</text>
+</g>
+<path d="M600 260 V302" class="scan flow" marker-end="url(#arrowGreen)"/>
+<circle r="7" fill="#27966a" class="dot"><animateMotion dur="1.5s" repeatCount="indefinite" path="M600 260 V300"/></circle>
+
+<rect class="card" x="410" y="310" width="380" height="88" rx="20"/>
+<rect x="440" y="337" width="34" height="34" rx="10" fill="#e7f5eb"/>
+<path d="M448 355l8-9 7 6 7-10" fill="none" stroke="#247b55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="495" y="348" class="heading">React + Vite interface</text>
+<text x="495" y="374" class="sub">Choose the task that you need</text>
+
+<!-- Split -->
+<path d="M600 398 V430 H300 V470" class="scan flow" marker-end="url(#arrowGreen)"/>
+<path d="M600 430 H900 V470" class="guide flowSlow" marker-end="url(#arrowOrange)"/>
+<circle r="7" fill="#27966a" class="dot"><animateMotion dur="2.4s" repeatCount="indefinite" path="M600 398 V430 H300 V468"/></circle>
+<circle r="7" fill="#ea8b22" class="dot"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M600 398 V430 H900 V468"/></circle>
+
+<!-- Left path -->
+<rect x="74" y="480" width="452" height="90" rx="20" fill="#f1faf4" stroke="#a9d9bc" stroke-width="2"/>
+<circle cx="125" cy="525" r="25" fill="#d9f1e2"/>
+<path d="M125 506c-15 11-17 25 0 38 17-13 15-27 0-38zm0 6v28" fill="none" stroke="#258052" stroke-width="2.5" stroke-linecap="round"/>
+<text x="170" y="517" class="heading">01 · Leaf image scan</text>
+<text x="170" y="544" class="sub">Upload a supported crop leaf photo</text>
+<path d="M300 570 V608" class="scan flow" marker-end="url(#arrowGreen)"/>
+<circle r="6" fill="#27966a" class="dot"><animateMotion dur="1.3s" repeatCount="indefinite" path="M300 570 V607"/></circle>
+<rect class="card" x="74" y="616" width="452" height="82" rx="18"/>
+<text x="110" y="650" class="heading">FastAPI · /predict</text>
+<text x="110" y="675" class="sub">Validate image · RGB · resize 224 × 224</text>
+<path d="M300 698 V735" class="scan flow" marker-end="url(#arrowGreen)"/>
+<circle r="6" fill="#27966a" class="dot"><animateMotion dur="1.3s" repeatCount="indefinite" path="M300 698 V734"/></circle>
+<rect x="74" y="743" width="452" height="94" rx="20" fill="url(#green)" filter="url(#shadow)"/>
+<text x="110" y="780" font-size="22" font-weight="800" fill="#fff">LiteRT model inference</text>
+<text x="110" y="808" font-size="15" fill="#e0f4e8">Predicted class · confidence · top 3</text>
+
+<!-- Right path -->
+<rect x="674" y="480" width="452" height="90" rx="20" fill="#fff8ed" stroke="#f3d3a4" stroke-width="2"/>
+<circle cx="725" cy="525" r="25" fill="#ffedcf"/>
+<path d="M715 519h20M715 526h15M715 533h18" stroke="#d47a1b" stroke-width="2.8" stroke-linecap="round"/>
+<text x="770" y="517" class="heading">02 · Ask Crop Doctor</text>
+<text x="770" y="544" class="sub">Type or use supported browser voice tools</text>
+<path d="M900 570 V608" class="guide flowSlow" marker-end="url(#arrowOrange)"/>
+<circle r="6" fill="#ea8b22" class="dot"><animateMotion dur="1.5s" repeatCount="indefinite" path="M900 570 V607"/></circle>
+<rect class="card" x="674" y="616" width="452" height="82" rx="18"/>
+<text x="710" y="650" class="heading">FastAPI · /advisory · /voice/ask</text>
+<text x="710" y="675" class="sub">Match question with the curated knowledge catalog</text>
+<path d="M900 698 V735" class="guide flowSlow" marker-end="url(#arrowOrange)"/>
+<circle r="6" fill="#ea8b22" class="dot"><animateMotion dur="1.5s" repeatCount="indefinite" path="M900 698 V734"/></circle>
+<rect x="674" y="743" width="452" height="94" rx="20" fill="#fff0d9" stroke="#efbd75" stroke-width="2"/>
+<text x="710" y="780" font-size="22" font-weight="800" fill="#96500f">Curated crop guidance</text>
+<text x="710" y="808" font-size="15" fill="#895f31">Available sources · localized responses</text>
+
+<text x="600" y="875" text-anchor="middle" font-size="13" font-weight="700" fill="#648271">SCREENING IS NOT A CONFIRMED DIAGNOSIS  ·  ADVISORY IS A SEPARATE KNOWLEDGE LAYER</text>
+</svg>
