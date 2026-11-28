@@ -5,6 +5,8 @@
 
 <div align="center">
   <img src="docs/assets/krishimitra-banner.svg" alt="KrishiMitra AI — Crop disease insights, clearer guidance, local languages" width="100%" />
+  <br/>
+  <img src="docs/assets/animated-feature-icons.svg" alt="Animated 3D crop scan, AI, voice and agriculture feature icons" width="88%" />
 
   <p>
     <strong>Multilingual crop disease detection & source-backed crop guidance</strong>
