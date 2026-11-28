@@ -34,6 +34,49 @@
   </p>
 </div>
 
+
+<div align="center">
+  <h2>🌾 From a leaf photo to clearer next steps</h2>
+  <p><strong>One connected workflow. Three practical capabilities. Clear boundaries around AI.</strong></p>
+  <table>
+    <tr>
+      <td align="center" width="25%">
+        <h3>📷 01 · SCAN</h3>
+        <strong>Leaf image</strong><br/>
+        Upload a supported leaf image and receive a model prediction with confidence information.
+      </td>
+      <td align="center" width="25%">
+        <h3>🧠 02 · UNDERSTAND</h3>
+        <strong>Crop insight</strong><br/>
+        Keep model classification separate from the curated crop-advisory knowledge layer.
+      </td>
+      <td align="center" width="25%">
+        <h3>🌱 03 · GUIDANCE</h3>
+        <strong>Useful next steps</strong><br/>
+        Retrieve available, source-maintained guidance for supported crop and disease topics.
+      </td>
+      <td align="center" width="25%">
+        <h3>🎙️ 04 · CONNECT</h3>
+        <strong>Local languages</strong><br/>
+        Ask questions in English, Telugu or Hindi using text or supported browser voice features.
+      </td>
+    </tr>
+  </table>
+</div>
+
+### What faculty can review
+
+| Review area | What to look for |
+|---|---|
+| **Problem–solution fit** | A farmer-oriented flow that brings leaf screening and accessible crop information into one interface. |
+| **Technical implementation** | React + TypeScript frontend, FastAPI backend and LiteRT model inference. |
+| **Responsible AI design** | Confidence-aware output, an uncertainty threshold, and a separate advisory layer rather than presenting a prediction as a diagnosis. |
+| **Knowledge quality** | Curated advisory coverage with documented source notes and explicit gaps. |
+| **Reproducibility** | Local setup, API endpoints and test commands documented below. |
+
+> **A transparent prototype, not an overclaimed product:** the current README documents supported classes, the 70% uncertainty threshold, advisory coverage and known model limitations. No model-accuracy percentage is claimed without a ground-truth evaluation.
+
+
 ---
 
 ## Project at a glance
