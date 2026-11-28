@@ -1,241 +1,229 @@
 <!--
-  KrishiMitra AI — faculty-review README
-  Keep claims aligned with the implementation and documented model limitations.
+  KrishiMitra AI — project README
+  Keep every capability, metric and deployment claim aligned with the code.
 -->
 
 <div align="center">
-  <img src="docs/assets/krishimitra-banner.svg" alt="KrishiMitra AI — Crop disease insights, clearer guidance, local languages" width="100%" />
+  <img src="docs/assets/krishimitra-banner.svg" alt="KrishiMitra AI — crop disease screening and farmer guidance" width="100%" />
   <br/>
-  <img src="docs/assets/animated-feature-icons.svg" alt="Animated 3D crop scan, AI, voice and agriculture feature icons" width="88%" />
+  <img src="docs/assets/animated-feature-icons.svg" alt="Crop scanning, AI, voice and agriculture feature icons" width="88%" />
+
+  <h1>🌱 KrishiMitra AI</h1>
+  <p><strong>Crop disease screening. Understandable guidance. Local-language access.</strong></p>
+  <p>A farmer-focused AI prototype that combines leaf-image classification with a separate, curated crop-advisory knowledge layer.</p>
 
   <p>
-    <strong>Multilingual crop disease detection & source-backed crop guidance</strong>
+    <img src="https://img.shields.io/badge/AVISHKAAR-Season%204-168653?style=for-the-badge" alt="Avishkaar Season 4" />
+    <img src="https://img.shields.io/badge/React-Vite-3178c6?style=for-the-badge&logo=react&logoColor=white" alt="React and Vite" />
+    <img src="https://img.shields.io/badge/TypeScript-Frontend-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/LiteRT-Model-orange?style=for-the-badge" alt="LiteRT" />
   </p>
   <p>
-    A farmer-focused prototype that combines leaf-image classification,
-    curated crop knowledge and multilingual question matching.
-  </p>
-
-  <p>
-    <a href="#project-at-a-glance">Project overview</a> ·
-    <a href="#the-problem">Problem</a> ·
-    <a href="#what-we-built">Solution</a> ·
-    <a href="#system-architecture">Architecture</a> ·
-    <a href="#run-locally">Run locally</a> ·
-    <a href="#responsible-use--current-limitations">Limitations</a>
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/AVISHKAAR-Season%204-16a36a?style=flat-square" alt="Avishkaar Season 4" />
-    <img src="https://img.shields.io/badge/Frontend-React%20%7C%20Vite%20%7C%20TypeScript-3178c6?style=flat-square&logo=react&logoColor=white" alt="React Vite TypeScript" />
-    <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-    <img src="https://img.shields.io/badge/ML-LiteRT-ff9d00?style=flat-square" alt="LiteRT" />
-    <img src="https://img.shields.io/badge/Languages-English%20%7C%20Telugu%20%7C%20Hindi-7b61a8?style=flat-square" alt="English Telugu Hindi" />
+    <a href="#-what-is-krishimitra">Overview</a> ·
+    <a href="#-features">Features</a> ·
+    <a href="#-how-it-works">How it works</a> ·
+    <a href="#-supported-model-classes">Supported classes</a> ·
+    <a href="#-run-locally">Run locally</a> ·
+    <a href="#-responsible-ai--limitations">Limitations</a>
   </p>
 </div>
-
-
-<div align="center">
-  <h2>🌾 From a leaf photo to clearer next steps</h2>
-  <p><strong>One connected workflow. Three practical capabilities. Clear boundaries around AI.</strong></p>
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <h3>📷 01 · SCAN</h3>
-        <strong>Leaf image</strong><br/>
-        Upload a supported leaf image and receive a model prediction with confidence information.
-      </td>
-      <td align="center" width="25%">
-        <h3>🧠 02 · UNDERSTAND</h3>
-        <strong>Crop insight</strong><br/>
-        Keep model classification separate from the curated crop-advisory knowledge layer.
-      </td>
-      <td align="center" width="25%">
-        <h3>🌱 03 · GUIDANCE</h3>
-        <strong>Useful next steps</strong><br/>
-        Retrieve available, source-maintained guidance for supported crop and disease topics.
-      </td>
-      <td align="center" width="25%">
-        <h3>🎙️ 04 · CONNECT</h3>
-        <strong>Local languages</strong><br/>
-        Ask questions in English, Telugu or Hindi using text or supported browser voice features.
-      </td>
-    </tr>
-  </table>
-</div>
-
-### What judges can review
-
-| Review area | What to look for |
-|---|---|
-| **Problem–solution fit** | A farmer-oriented flow that brings leaf screening and accessible crop information into one interface. |
-| **Technical implementation** | React + TypeScript frontend, FastAPI backend and LiteRT model inference. |
-| **Responsible AI design** | Confidence-aware output, an uncertainty threshold, and a separate advisory layer rather than presenting a prediction as a diagnosis. |
-| **Knowledge quality** | Curated advisory coverage with documented source notes and explicit gaps. |
-| **Reproducibility** | Local setup, API endpoints and test commands documented below. |
-
-> **A transparent prototype, not an overclaimed product:** the current README documents supported classes, the 70% uncertainty threshold, advisory coverage and known model limitations. No model-accuracy percentage is claimed without a ground-truth evaluation.
-
 
 ---
 
-## Project at a glance
+## 🌾 What is KrishiMitra?
 
-| | |
+KrishiMitra AI is a multilingual crop-health screening and information prototype designed around a simple farmer workflow:
+
+1. **Upload a leaf photo** from a supported crop.
+2. **Review the model's prediction** and confidence information.
+3. **Explore relevant crop guidance** from a curated knowledge catalog.
+4. **Ask a follow-up question** in English, Telugu or Hindi using the available text and browser voice interface.
+
+The goal is to make an initial crop-health check easier to access—not to replace an agricultural expert, laboratory diagnosis or local extension service.
+
+> **Important:** KrishiMitra provides an AI-generated image classification for screening. It is not a confirmed diagnosis. Advisory content is a separate curated knowledge layer and is not generated from the model's confidence score.
+
+## ✨ Features
+
+| Feature | What it does | Implementation |
+|---|---|---|
+| 📷 **Leaf image screening** | Accepts an image and returns a predicted class, confidence and top-three predictions. | LiteRT / TensorFlow Lite inference |
+| 🧭 **Confidence-aware result** | Marks predictions below the configured 70% threshold as uncertain. | Backend inference logic |
+| 🌱 **Crop Doctor** | Retrieves available crop and disease information from a maintained advisory catalog. | Curated advisory service |
+| 🎙️ **Voice Mitra** | Matches a typed or transcribed farmer question to relevant advisory information. | Voice-question API and browser speech features |
+| 🌐 **Three-language interface** | Provides English, Telugu and Hindi content for supported flows. | React frontend and localized advisory content |
+| 📊 **Scan dashboard** | Shows a browser-local summary and recent scan history. | Client-side browser storage |
+| 📚 **Knowledge center** | Presents educational crop information and source-status context. | Curated frontend and backend content |
+
+### Why separate prediction from advice?
+
+The image model answers: **“Which supported class does this image most resemble?”**
+
+The advisory service answers: **“What reviewed information is available for this crop or disease topic?”**
+
+Keeping these responsibilities separate makes the system easier to explain, review and improve. A high model confidence score does not make an advisory entry more authoritative.
+
+## 🧑‍🌾 The problem we are addressing
+
+Farmers may have difficulty recognizing visible crop symptoms, finding understandable information quickly, or accessing guidance in a familiar language. KrishiMitra explores how a lightweight image-screening workflow and localized educational information can help with the first step.
+
+| Challenge | KrishiMitra approach |
 |---|---|
-| **Project** | KrishiMitra AI |
-| **Domain** | AI for Agriculture |
-| **Core idea** | Help farmers screen supported leaf images and access understandable, localized crop guidance |
-| **Interface** | React + Vite + TypeScript |
-| **API** | Python + FastAPI |
-| **Inference** | LiteRT (TensorFlow Lite) |
-| **Languages** | English, Telugu and Hindi |
-| **Project lead** | Rohith Bandi |
+| Unfamiliar leaf symptoms | Image-based screening for a defined set of classes |
+| Difficult-to-find information | A searchable, curated crop-advisory layer |
+| Language barriers | English, Telugu and Hindi support in implemented flows |
+| Overconfident AI answers | Confidence threshold, uncertainty state and explicit limitations |
 
-## The problem
-
-Crop-health issues can be difficult to recognize early. Farmers may also have limited access to agricultural experts, and delayed identification can contribute to crop loss and reduced income.
-
-KrishiMitra AI focuses on three practical challenges:
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🌿 Early identification</h3>
-      A farmer may not know what a visible leaf symptom indicates or what to check next.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🤝 Access to guidance</h3>
-      Agricultural expertise and understandable information may not always be readily available.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🌐 Language access</h3>
-      Useful information is more approachable when farmers can interact in a familiar language.
-    </td>
-  </tr>
-</table>
-
-## What we built
-
-KrishiMitra AI brings three connected capabilities into one web application.
-
-| Capability | Farmer-facing experience | Implementation |
-|---|---|---|
-| **📷 Leaf scan** | Upload a leaf image and view a predicted class, confidence and top-three scores. | LiteRT image classifier exposed through `POST /predict`. |
-| **🌱 Crop Doctor** | Access curated guidance for supported crop-disease topics. | Source-maintained advisory catalog exposed through `POST /advisory`. |
-| **🎙️ Voice Mitra** | Ask a question by typing or using browser voice features in English, Telugu or Hindi. | Question matching against the curated catalog through `POST /voice/ask`. |
-
-> **Important design choice:** prediction and advisory are separate. The ML model classifies an image; the advisory layer retrieves or matches reviewed knowledge. The system does not treat a model prediction as a confirmed diagnosis.
-
-## Demo evidence
-
-The current prototype has been exercised through these demonstration flows:
-
-| Demo | Observed result | What this demonstrates |
-|---|---|---|
-| **Leaf-image screening** | The bundled sample image was processed by the real LiteRT pipeline and returned a Tomato Late Blight prediction with a 99.7% score in that run. | The exported model loads and produces a prediction through the application pipeline. This single image is a smoke test, not an accuracy measurement or confirmed diagnosis. |
-| **English Crop Doctor** | A typed question about tomato late blight returned symptoms, possible causes, preventive measures, safe next steps and an NC State Extension reference. | The advisory layer can retrieve supported, referenced information. |
-| **Telugu Voice Mitra** | A typed Telugu question about tomato late blight returned Telugu advisory content. | The multilingual question-and-response flow works for this tested example. |
-| **Hindi Voice Mitra** | A typed Hindi question about tomato late blight returned Hindi advisory content. | The multilingual question-and-response flow works for this tested example. |
-
-**Demo note:** The English, Telugu and Hindi tests above used typed questions. The interface exposes browser voice controls, but microphone recognition and spoken playback should be tested separately on the presentation device before claiming a complete voice-input demonstration.
-
-For a live presentation, use this sequence: (1) upload a supported leaf image, (2) explain the predicted class and confidence as a screening result, (3) ask the Crop Doctor a tomato late-blight question, and (4) repeat the advisory question in Telugu and Hindi.
-
-## System architecture
+## 🧩 How it works
 
 ```mermaid
-flowchart TB
-    U["Farmer"] --> UI["React + Vite + TypeScript"]
-    UI --> API["FastAPI application"]
-    API --> ML["LiteRT image inference"]
-    API --> KB["Curated crop advisory"]
-    API --> VM["Voice Mitra question matching"]
-    ML --> P["Predicted class + confidence + top 3"]
-    KB --> G["Supported, referenced guidance"]
-    VM --> G
-    P --> UI
-    G --> UI
+flowchart TD
+    A["Farmer opens KrishiMitra"] --> B["React + Vite web interface"]
+    B --> C{"Choose a task"}
+    C --> D["Upload leaf image"]
+    C --> E["Ask Crop Doctor / Voice Mitra"]
+    D --> F["FastAPI /predict"]
+    F --> G["Image validation and 224 × 224 RGB preprocessing"]
+    G --> H["LiteRT model inference"]
+    H --> I["Class, confidence and top-three scores"]
+    I --> J["Confidence threshold: 70%"]
+    J --> K["Screening result shown in interface"]
+    E --> L["FastAPI /advisory or /voice/ask"]
+    L --> M["Curated advisory knowledge"]
+    M --> N["Available localized guidance and references"]
 ```
 
 ### Technology stack
 
-| Layer | Tools | Responsibility |
+| Layer | Technology | Responsibility |
 |---|---|---|
-| Frontend | React, Vite, TypeScript | Farmer-facing dashboard and interactions |
-| Backend | Python, FastAPI | API routes and application logic |
-| ML inference | LiteRT / TensorFlow Lite | Leaf-image classification |
-| Knowledge | Curated advisory resources | Supported crop and disease information |
-| Voice | Browser speech recognition and synthesis | Voice input/output where browser support is available |
+| Frontend | React, Vite, TypeScript | User interface, scan workflow and dashboard |
+| Backend | Python, FastAPI, Uvicorn | API endpoints and application logic |
+| Model runtime | LiteRT / TensorFlow Lite | On-device-style local server inference from the exported model |
+| Image processing | Pillow, NumPy | Image decoding, RGB conversion and tensor preparation |
+| Advisory | Curated knowledge catalog | Retrieval of available crop and disease information |
+| Voice experience | Browser speech capabilities and question-matching API | Speech interaction where supported by the browser |
 
-## Model transparency
+## 🧪 Demo evidence
 
-The current exported model and API pipeline have the following documented behavior:
+The project has been exercised locally with the real exported model and application API.
 
-- Input tensor: float32 `[1, 224, 224, 3]` RGB.
-- Output: 10 classes.
-- Input images are converted to RGB and resized to `224 × 224`.
-- Normalization is embedded in the model graph as `pixel / 127.5 - 1`; the API passes resized RGB pixel values in the `[0, 255]` range.
-- Prediction confidence and top-three scores are returned as percentages.
-- A top score below **70%** is marked **uncertain**; the primary crop and disease are omitted.
+| Test performed | Observed result | What it demonstrates |
+|---|---|---|
+| Sample leaf image smoke test | The bundled sample image returned **Tomato Late Blight** with a **99.7% confidence score** in that run. | The model loaded and produced an inference result for this sample. |
+| Health endpoint | Returned `status: ok`, `model_assets_available: true` and `inference_ready: true` while the backend was running. | The API could initialize its model assets and inference runtime at that time. |
+| Telugu advisory example | A typed Telugu question about tomato late blight returned localized advisory content. | The tested Telugu text-question flow worked. |
+| Hindi advisory example | A typed Hindi question about tomato late blight returned localized advisory content. | The tested Hindi text-question flow worked. |
 
-The model file does not record its original training-time resize/interpolation configuration. The API's bilinear resize should be checked against the original training pipeline before validation results are treated as directly comparable.
+**How to interpret these results:** the 99.7% value is the model's confidence for one sample prediction, not model accuracy. These are functional smoke tests, not a held-out evaluation or a field trial. Voice input and spoken output should be tested separately on the device and browser used for a live demonstration.
 
-## Responsible use & current limitations
+## 🧠 Model details
 
-We want the system's boundaries to be as clear as its capabilities.
+| Property | Current implementation |
+|---|---|
+| Model file | `backend/app/models/krishimitra_model.tflite` |
+| Class mapping | `backend/app/models/class_names.json` |
+| Input tensor | `[1, 224, 224, 3]` |
+| Input data type | `float32` for the inspected model |
+| Image format | RGB |
+| Resize dimensions | 224 × 224 |
+| Output classes | 10 |
+| Uncertainty threshold | 70% |
 
-- A model prediction is an initial screening result, **not a confirmed diagnosis**.
-- The classifier only supports the classes represented by the current model; it is not a universal crop-disease detector.
-- Low-confidence predictions are explicitly marked uncertain.
-- Advisory responses are limited to the reviewed catalog. Unsupported or ambiguous questions do not receive invented disease-specific advice.
-- Advisory entries do not prescribe pesticides, chemical dosages or treatment schedules.
-- Voice recognition and speech quality depend on browser support and language availability.
-- The real-model smoke test is not an accuracy evaluation; no accuracy percentage is claimed here. The 99.7% score shown in the demo is the confidence for one sample prediction, not model accuracy.
+The backend converts uploaded images to RGB, resizes them to 224 × 224 using bilinear interpolation and prepares the input tensor for the model. The exported model contains its own normalization operations; the backend supplies RGB pixel values.
 
-### Advisory coverage
+The model's original training-time resize/interpolation configuration has not yet been independently confirmed. The preprocessing pipeline should be compared with the training pipeline before making claims about evaluation performance.
 
-Disease-specific referenced information is currently documented for tomato early blight, late blight and bacterial spot, plus maize common rust and northern corn leaf blight. Grape black rot and Esca are recognized but return limited, general-only guidance pending source review.
+### Supported model classes
 
-See **[Crop advisory sources and coverage notes](docs/crop-advisory-sources.md)** for the maintained references.
+The current class-label file contains these 10 output classes:
 
-## Run locally
+| Crop | Supported classes |
+|---|---|
+| 🍅 Tomato | Healthy · Early blight · Late blight · Bacterial spot |
+| 🌽 Corn (maize) | Healthy · Common rust · Northern leaf blight |
+| 🍇 Grape | Healthy · Black rot · Esca (Black Measles) |
 
-### 1. Clone the repository
+The class list describes what the classifier can output. It does **not** mean every class has equally detailed, source-reviewed advisory coverage.
+
+## 📚 Advisory sources and coverage
+
+The advisory feature uses a fixed, curated knowledge module. It does not generate disease-control advice with an external generative AI service.
+
+| Crop / disease topic | Advisory coverage |
+|---|---|
+| Tomato early blight | Disease-specific extension reference available |
+| Tomato late blight | Disease-specific extension reference available |
+| Tomato bacterial spot | Disease-specific extension reference available |
+| Maize common rust | Disease-specific extension reference available |
+| Northern corn leaf blight | Disease-specific extension reference available |
+| Grape black rot | Limited general information; disease-specific guidance pending source review |
+| Grape Esca | Limited general information; disease-specific guidance pending source review |
+| Healthy classes | General educational information, not disease-specific guidance |
+
+References include NC State Extension and the Crop Protection Network. Read the [advisory source and coverage notes](docs/crop-advisory-sources.md) for the reference list and important regional caveats.
+
+The referenced material may not be directly suitable for every Indian growing region. Farmers should consult a local Krishi Vigyan Kendra (KVK) or agricultural extension worker before taking action. Telugu and Hindi advisory translations are provided for accessibility but have not yet been reviewed by agricultural subject-matter translators.
+
+## 🚀 Run locally
+
+### 1. Prerequisites
+
+- Python 3.10 or a compatible Python version supported by the dependencies
+- Node.js and npm
+- Git
+
+### 2. Clone the repository
 
 ```bash
 git clone https://github.com/rohitbandi0311-afk/KrishiMitra-AI.git
 cd KrishiMitra-AI
 ```
 
-### 2. Prepare model assets
+### 3. Set up the Python environment
 
-Place these files in `backend/app/models/`:
-
-- `krishimitra_model.tflite`
-- `class_names.json`
-
-The class-name JSON may be a list, integer-indexed mapping, or an object containing `class_names`, `classes` or `labels`. Entries may include a label and optional crop and disease values.
-
-### 3. Install dependencies and start the API
-
-**Windows PowerShell**
+**Windows PowerShell:**
 
 ```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-python -m uvicorn backend.app.main:app --reload
 ```
 
-The API is available at `http://127.0.0.1:8000`.
+If PowerShell blocks activation, run the project commands using the virtual-environment interpreter directly:
 
-| Method & endpoint | Purpose |
-|---|---|
-| `GET /health` | Checks model asset presence and inference runtime initialization. |
-| `POST /predict` | Accepts an image in the multipart `file` field and returns classification results. |
-| `POST /advisory` | Returns curated guidance for a model label and language. |
-| `POST /voice/ask` | Matches a farmer's question against the curated advisory catalog. |
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
 
-### 4. Start the frontend
+### 4. Check model assets
+
+Confirm these files exist:
+
+```text
+backend/app/models/
+├── krishimitra_model.tflite
+└── class_names.json
+```
+
+The class-label order must match the model output indices. The backend checks that the number of class labels matches the model's output class count.
+
+### 5. Start the backend
+
+From the repository root:
+
+```powershell
+python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload
+```
+
+Useful backend URLs:
+
+- Health check: [http://127.0.0.1:8000/health](http://127.0.0.1:8000/health)
+- Interactive API docs: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+
+### 6. Start the frontend
 
 Open a second terminal:
 
@@ -245,70 +233,116 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite. Its `/api` development proxy forwards requests to the backend at `http://127.0.0.1:8000`.
+Open the local URL printed by Vite (typically `http://127.0.0.1:5173`).
 
-To connect a hosted API, set `VITE_API_BASE_URL` in `frontend/.env.local` and configure backend CORS if the frontend and API use different origins.
+For local development, the frontend uses its Vite API proxy to communicate with the backend. For a hosted backend, configure `VITE_API_BASE_URL` in the frontend environment and allow the deployed frontend origin in backend CORS settings.
 
-## Tests
+## 🔌 API reference
 
-Run backend API and inference tests from the project root:
+The FastAPI application currently exposes these endpoints:
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| `GET` | `/health` | Reports API health, model asset availability and inference readiness |
+| `POST` | `/predict` | Accepts an image in the multipart `file` field and returns the prediction, confidence, top-three scores and status |
+| `POST` | `/advisory` | Returns curated advisory information for a requested label and language |
+| `POST` | `/voice/ask` | Matches a typed or transcribed question against the advisory catalog |
+
+Open `/docs` while the backend is running for the interactive OpenAPI/Swagger interface and request schemas.
+
+## ✅ Tests
+
+Install development dependencies from the repository root:
 
 ```powershell
 python -m pip install -r requirements-dev.txt
+```
+
+Run backend tests:
+
+```powershell
 python -m unittest discover -s backend/tests -p "test_*.py"
 ```
 
-Run the real-model smoke test separately:
+Run the real-model smoke test:
 
 ```powershell
 python -m backend.tests.real_model_smoke
 ```
 
-It prints the model output for `data/sample_leaf.jpg`; no ground-truth label is supplied, so this is **not** an accuracy test.
-
-Run frontend scan-flow tests from `frontend/`:
+Run frontend tests from `frontend/`:
 
 ```powershell
 npm test
 ```
 
-## Repository map
+Build the frontend for production:
+
+```powershell
+npm run build
+```
+
+A smoke test checks that a sample can be processed. It does not establish accuracy, robustness across farms, or suitability for real-world decisions.
+
+## 🗂️ Repository structure
 
 ```text
 KrishiMitra-AI/
-├── ml/                         # Model development and ML utilities
 ├── backend/
 │   └── app/
-│       ├── models/             # Model and class-label assets
-│       ├── crop_advisory/      # Curated, localized advisory content
-│       ├── inference.py        # Image preprocessing and LiteRT inference
-│       └── main.py             # FastAPI application entry point
-├── frontend/                   # React + Vite + TypeScript application
+│       ├── models/              # TFLite model and class-label mapping
+│       ├── crop_advisory/       # Curated advisory and question matching
+│       ├── inference.py         # Image preprocessing and model inference
+│       └── main.py              # FastAPI routes
+├── frontend/                    # React + Vite + TypeScript application
 ├── data/
-│   └── kb/                     # Crop and disease knowledge resources
-├── docs/                       # Project and advisory documentation
-│   └── assets/                 # README visual assets
+│   └── kb/                      # Knowledge resources
+├── docs/
+│   ├── assets/                  # README visual assets
+│   └── crop-advisory-sources.md # Advisory references and coverage notes
+├── ml/                          # Model development resources
+├── requirements.txt
+├── requirements-dev.txt
 └── README.md
 ```
 
-## Project direction
+## ⚠️ Responsible AI & limitations
 
-The codebase is organized to support continued work on model development, farmer-facing features, localized knowledge resources and broader crop coverage. New disease-specific guidance should be added only after source review and validation.
+- **Not a diagnosis:** predictions are screening outputs and must be checked by a qualified person.
+- **Limited class coverage:** the model only predicts the 10 classes listed above; unfamiliar crops, diseases, backgrounds or image conditions may produce unreliable results.
+- **Confidence is not correctness:** a high confidence score does not prove a prediction is correct.
+- **Uncertainty handling:** predictions below the configured 70% threshold are marked uncertain.
+- **Advisory coverage varies:** grape black rot and Esca currently have limited general guidance pending source review.
+- **No chemical prescriptions:** the advisory feature does not recommend pesticides, chemical dosages or treatment schedules.
+- **Regional relevance:** extension references may not represent local conditions in every Indian region.
+- **Translation review:** Telugu and Hindi translations have not yet received agricultural subject-matter translator review.
+- **Privacy:** the scan dashboard is described in the interface as browser-local; scan history can be removed by clearing it in the app or browser data. Do not upload sensitive personal information.
 
-## Project lead
+## 🛣️ Development roadmap
 
-<div align="center">
-  <h3>Rohith Bandi</h3>
-  <p>Project Lead · KrishiMitra AI</p>
-  <a href="https://github.com/rohitbandi0311-afk">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/itsrohith010/">LinkedIn</a>
-  <br/><br/>
-  <em>Building practical AI experiences for agriculture.</em>
-</div>
+- [ ] Complete a held-out evaluation with labelled test images and publish the methodology and results.
+- [ ] Compare API preprocessing against the original training pipeline.
+- [ ] Collect and evaluate real phone photographs under varied lighting and backgrounds.
+- [ ] Obtain agricultural subject-matter review for localized advisory translations.
+- [ ] Expand source-reviewed disease guidance where reliable regional references are available.
+- [ ] Complete production deployment and publish a verified public demo URL.
+- [ ] Test browser microphone and speech playback across target devices and languages.
+
+Roadmap items are planned work, not claims that these capabilities are already complete.
+
+## 👨‍💻 Project
+
+**KrishiMitra AI** · AI for Agriculture · Avishkaar Season 4
+
+**Project Lead:** Rohith Bandi
+
+- GitHub: [@rohitbandi0311-afk](https://github.com/rohitbandi0311-afk)
+- Repository: [KrishiMitra-AI](https://github.com/rohitbandi0311-afk/KrishiMitra-AI)
+- LinkedIn: [Rohith Bandi](https://www.linkedin.com/in/itsrohith010/)
 
 ---
 
 <div align="center">
-  <strong>🌱 KrishiMitra AI</strong><br/>
-  <sub>Crop intelligence designed around farmers — with transparency about what the prototype can and cannot do.</sub>
+  <h3>🌱 Built with the belief that useful AI should be understandable, accessible and honest about its limits.</h3>
+  <sub>KrishiMitra AI — a farmer-focused crop-health screening and guidance prototype.</sub>
 </div>
