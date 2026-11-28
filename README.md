@@ -77,22 +77,12 @@ Farmers may have difficulty recognizing visible crop symptoms, finding understan
 
 ## 🧩 How it works
 
-```mermaid
-flowchart TD
-    A["Farmer opens KrishiMitra"] --> B["React + Vite web interface"]
-    B --> C{"Choose a task"}
-    C --> D["Upload leaf image"]
-    C --> E["Ask Crop Doctor / Voice Mitra"]
-    D --> F["FastAPI /predict"]
-    F --> G["Image validation and 224 × 224 RGB preprocessing"]
-    G --> H["LiteRT model inference"]
-    H --> I["Class, confidence and top-three scores"]
-    I --> J["Confidence threshold: 70%"]
-    J --> K["Screening result shown in interface"]
-    E --> L["FastAPI /advisory or /voice/ask"]
-    L --> M["Curated advisory knowledge"]
-    M --> N["Available localized guidance and references"]
-```
+<div align="center">
+  <img src="docs/assets/animated-workflow.svg" alt="KrishiMitra AI animated workflow: farmer entry, leaf image screening through LiteRT, and multilingual crop guidance through the curated advisory layer" width="100%" />
+  <p><sub>Animated data-flow illustration. Green = leaf screening · Orange = curated crop guidance.</sub></p>
+</div>
+
+The workflow has two separate paths: image classification through `/predict`, and question matching through `/advisory` or `/voice/ask`. The model prediction is a screening result; it is not a confirmed diagnosis.
 
 ### Technology stack
 
